@@ -9,17 +9,17 @@ license = "LGPL-3.0-or-later"
 license-files = ["LICENSE"]
 requires-python = ">=3.12,<4.0"
 dependencies = [
-    "azure-storage-blob (>=12.30.0)",
-    "blessed (>=1.47.0)",
-    "chardet (>=7.5.1)",
+    "azure-storage-blob (>=12.31.1)",
+    "blessed (>=1.53.0)",
+    "chardet (>=7.7.0)",
     "halo (>=0.0.31)",
     "inquirer (>=3.4.1)",
     "mutagen (>=1.48.1)",
-    "mysql-connector-python (>=26.7.0)",
+    "mysql-connector-python (>=26.10.0)",
     "natsort (>=8.4.0)",
-    "numpy (>=2.5.1)",
-    "packaging (>=26.3)",
-    "paramiko (>=5.0.0)",
+    "numpy (>=2.5.5)",
+    "packaging (>=26.4)",
+    "paramiko (>=5.1.0)",
     "pexpect (>=4.9.0)",
     "pillow (>=13.0.0)",
     "polykit (>=0.15.0)",
@@ -29,15 +29,15 @@ dependencies = [
     "requests (>=2.34.2)",
     "rich (>=15.0.0)",
     "rsa (>=4.9.1)",
-    "scipy (>=1.18.0)",
-    "scp (>=0.16.1)",
-    "telethon (>=1.44.0)",
+    "scipy (>=1.18.1)",
+    "scp (>=0.16.2)",
+    "telethon (>=1.46.0)",
     "tomli-w (>=1.2.0)",
-    "tomlkit (>=0.15.1)",
-    "tqdm (>=4.70.0)",
-    "types-paramiko (>=5.0.0.20260724)",
+    "tomlkit (>=0.15.3)",
+    "tqdm (>=4.70.1)",
+    "types-paramiko (>=5.1.0.20261125)",
     "types-pillow (>=10.2.0.20240822)",
-    "types-requests (>=2.33.0.20260712)",
+    "types-requests (>=2.33.0.20261030)",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -45,7 +45,6 @@ classifiers = [
     "Intended Audience :: End Users/Desktop",
     "Intended Audience :: Information Technology",
     "Intended Audience :: System Administrators",
-    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -62,11 +61,11 @@ classifiers = [
 ]
 
 [tool.poetry.group.dev.dependencies]
-mypy = ">=2.3.0"
+mypy = ">=2.4.1"
 pdoc = ">=16.0.0"
 polykit = { path = "../polykit", develop = true }
-pre-commit = ">=4.6.1"
-ruff = ">=0.16.1"
+pre-commit = ">=4.7.0"
+ruff = ">=0.17.7"
 
 [build-system]
 requires = ["poetry-core>=2.0"]
